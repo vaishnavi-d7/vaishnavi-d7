@@ -1,4 +1,3 @@
-```markdown
 <!-- ======================================================================= -->
 <!--   GITHUB PROFILE README — VAISHNAVI D (@vaishnavi-d7)                   -->
 <!--   Upload your photo to assets/profile.jpg and update placeholder links. -->
@@ -262,4 +261,3 @@
 />
 
 </div>
-```
