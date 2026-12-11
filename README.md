@@ -1,5 +1,3 @@
-Separating the Tech Stack into categories makes it much cleaner and easier to scan! Here is the updated full `README.md` with your **Tech Stack** organized into **Languages**, **Frontend**, **Backend**, **Databases**, and **Tools & DevOps**:
-
 ```markdown
 <!-- ======================================================================= -->
 <!--   GITHUB PROFILE README — VAISHNAVI D (@vaishnavi-d7)                   -->
