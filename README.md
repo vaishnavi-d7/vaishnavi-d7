@@ -236,14 +236,14 @@
 <br />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vaishnavi-d7" target="_blank">
+  <a href="linkedin.com/in/vaishnavi-d-407169321" target="_blank">
     <img
       src="https://img.shields.io/badge/LinkedIn-16121E?style=for-the-badge&logo=linkedin&logoColor=FF69B4&color=FF69B4&labelColor=16121E"
       alt="LinkedIn"
     />
   </a>
   &nbsp;
-  <a href="mailto:vaishnavi.d7@example.com">
+    <a href="mailto:vaishnavixyz07@gmail.com">
     <img
       src="https://img.shields.io/badge/Email-16121E?style=for-the-badge&logo=gmail&logoColor=F8BBD0&color=F8BBD0&labelColor=16121E"
       alt="Email"
